@@ -1,5 +1,7 @@
 # PDFs
 
+**Stato:** Esperimento · fa parte di [Selfmade Utilities](https://github.com/bennhouse)
+
 Lettore ed editor PDF nativo per macOS della suite **Selfmade Utilities**, ispirato all'architettura modulare di [PdfCraft](https://github.com/storytold/pdfcraft) (ArtCraft) e costruito secondo le **Linee guida estetica - Reeder**.
 
 ## Funzionalità principali
